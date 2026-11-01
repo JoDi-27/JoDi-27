@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/profile-banner.png" alt="JoDi-27 — Software / AI &amp; Automation / Creative Experiments" width="100%">
+</p>
+
 ## Hi there 👋
 
 <!--
